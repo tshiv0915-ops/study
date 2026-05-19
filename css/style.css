@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background: #0f0f0f;
+    color: white;
+
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.header {
+
+    width: 100%;
+
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    background: #151515;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.logo {
+
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #00aaff;
+}
+
+/* SEARCH */
+
+#searchInput {
+
+    width: 350px;
+
+    padding: 12px 15px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 10px;
+
+    background: #222;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+/* GRID */
+
+.batch-grid {
+
+    width: 100%;
+
+    padding: 25px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(280px, 1fr));
+
+    gap: 25px;
+}
+
+/* CARD */
+
+.batch-card {
+
+    background: #1b1b1b;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    transition: 0.25s;
+
+    cursor: pointer;
+}
+
+.batch-card:hover {
+
+    transform: translateY(-5px);
+
+    background: #222;
+}
+
+/* IMAGE */
+
+.batch-card img {
+
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+}
+
+/* CONTENT */
+
+.batch-content {
+
+    padding: 15px;
+}
+
+.batch-title {
+
+    font-size: 20px;
+
+    margin-bottom: 10px;
+
+    line-height: 1.4;
+}
+
+.batch-teacher {
+
+    color: #bbb;
+
+    margin-bottom: 8px;
+}
+
+.batch-subject {
+
+    color: #00aaff;
+
+    font-weight: bold;
+}
+
+/* EMPTY */
+
+.empty {
+
+    width: 100%;
+
+    text-align: center;
+
+    margin-top: 60px;
+
+    color: #888;
+
+    font-size: 20px;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    .header {
+
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #searchInput {
+
+        width: 100%;
+    }
+
+    .logo {
+
+        text-align: center;
+    }
+}
